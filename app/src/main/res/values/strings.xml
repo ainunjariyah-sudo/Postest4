@@ -1,0 +1,44 @@
+<resources>
+    <!-- Nama Aplikasi -->
+    <string name="app_name">Postest4</string>
+
+    <!-- Judul Utama -->
+    <string name="data_kewarganegaraan">Data Kewarganegaraan Indonesia:</string>
+
+    <!-- Label Form -->
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="nik">NIK</string>
+    <string name="kabupaten">Kabupaten</string>
+    <string name="kecamatan">Kecamatan</string>
+    <string name="desa">Desa</string>
+    <string name="rt">RT</string>
+    <string name="rw">RW</string>
+
+    <!-- Jenis Kelamin -->
+    <string name="jenis_kelamin">Jenis Kelamin:</string>
+    <string name="laki_laki">Laki-Laki</string>
+    <string name="perempuan">Perempuan</string>
+
+    <!-- Status Pernikahan -->
+    <string name="status_pernikahan">Status Pernikahan :</string>
+    <string name="belum_menikah">Belum Menikah</string>
+    <string name="menikah">Menikah</string>
+    <string name="cerai_hidup">Cerai Hidup</string>
+    <string name="cerai_mati">Cerai Mati</string>
+
+    <!-- Tombol -->
+    <string name="simpan_data">Simpan Data</string>
+    <string name="reset_data">Reset Data</string>
+
+    <!-- Output -->
+    <string name="daftar_warga">Daftar Warga Negara:</string>
+
+    <!-- Pesan Validasi & Notifikasi -->
+    <string name="pesan_nama_nik_kosong">Nama dan NIK wajib diisi!</string>
+    <string name="pesan_jenis_kelamin_kosong">Pilih jenis kelamin!</string>
+    <string name="pesan_data_tersimpan">Data berhasil disimpan!</string>
+    <string name="pesan_data_terhapus">Semua data berhasil dihapus!</string>
+
+    <!-- Placeholder jika belum ada data -->
+    <string name="belum_ada_data">Belum ada data warga yang tersimpan.</string>
+</resources>
